@@ -1,6 +1,6 @@
 {
-  "cycle": "2026-11",
-  "units_used": 265,
+  "cycle": "2026-12",
+  "units_used": 0,
   "blocked": false,
   "blocked_reason": null,
   "last_scan": {
@@ -136,5 +136,5 @@
     "MW": "Ryanair"
   },
   "units_limit": 1000,
-  "remote_remaining": 735
+  "remote_remaining": null
 }
