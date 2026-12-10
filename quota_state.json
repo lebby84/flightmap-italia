@@ -1,10 +1,10 @@
 {
   "cycle": "2026-12",
-  "units_used": 341,
+  "units_used": 1430,
   "blocked": false,
   "blocked_reason": null,
   "last_scan": {
-    "BLQ": "2026-12-03T01:11:28+01:00",
+    "BLQ": "2026-12-10T17:40:27+01:00",
     "VRN": "2026-11-25T08:56:39",
     "BGY": "2026-11-25T08:56:39",
     "FLR": "2026-11-25T08:56:39",
@@ -135,6 +135,6 @@
     "A5": "HOP!",
     "MW": "Ryanair"
   },
-  "units_limit": 1000,
-  "remote_remaining": 659
+  "units_limit": 2000,
+  "remote_remaining": 570
 }
